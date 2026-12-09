@@ -28,9 +28,9 @@
 
 ## ABOUT ME & WHAT I DO
 
-Hi, I am **Rohan Gupta** (known online as `cyberlurq`). I am a Cyber Security & Forensics graduate (**9.43 CGPA**) with published security research. I teach cybersecurity and Python, and I am interested in vulnerability research: how flaws arise, how they can be exploited, and how to mitigate them across cloud, web, identity and API surfaces.
+Hi, I am **Rohan Gupta** (known online as `cyberlurq`). I am a Cyber Security & Forensics graduate (**9.43 CGPA**) with published security research. I teach cybersecurity, and I am interested in vulnerability research: how flaws arise, how they can be exploited, and how to mitigate them across cloud, web, identity and API surfaces.
 
-- **Teaching:** Cyber Security to final-year B.Tech specialisation students, and Python & SQL to MCA students, with a practical, industry-focused approach.
+- **Teaching:** Cyber Security to final-year B.Tech specialisation students, with a practical, industry-focused approach.
 - **Researching:** Network security, blockchain for cybersecurity, and smart-city security.
 - **Building:** Hands-on security labs, such as a segmented network with a DMZ (see below).
 - **Community:** Member of [0x0 PIR4T3S](https://github.com/0x0pirates).
@@ -44,7 +44,6 @@ Hi, I am **Rohan Gupta** (known online as `cyberlurq`). I am a Cyber Security & 
 A DMZ topology with pfSense (LAN, DMZ and core interfaces), VyOS routing, Ubuntu DHCP and an nginx web server, configured so internal and external users can reach the DMZ-hosted website.
 `GNS3` · `pfSense` · `VyOS` · `nginx` · `Ubuntu`
 
-*(Add the repo link here once you push it.)*
 
 ---
 
