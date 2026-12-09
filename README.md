@@ -8,7 +8,7 @@
 
 <h3 align="center">Cyber Security Educator · Security Researcher · Member, 0x0 PIR4T3S</h3>
 
-<p align="center"><i>"[Your tagline]"</i></p>
+<p align="center"><i>"Lurking in the Shadows, Guarding the Light"</i></p>
 
 <p align="center">
   <a href="https://www.cyberlurq.com">Website</a> |
